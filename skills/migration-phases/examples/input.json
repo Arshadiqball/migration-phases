@@ -1,0 +1,17 @@
+{
+  "rollback": "Point reads back at the old column.",
+  "phases": [
+    {
+      "name": "expand",
+      "note": "Add the new column and write both."
+    },
+    {
+      "name": "migrate",
+      "note": "Backfill the new column."
+    },
+    {
+      "name": "contract",
+      "note": "Remove the old column after the backfill."
+    }
+  ]
+}
